@@ -5,9 +5,7 @@
   "buildCommand": "npm run build",
   "functions": {
     "api/index.mjs": {
-      "includeFiles": [
-        "dist/fjob-frontend-web/**"
-      ]
+      "includeFiles": "dist/fjob-frontend-web/**"
     }
   },
   "rewrites": [
