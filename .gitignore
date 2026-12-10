@@ -1,5 +1,6 @@
 # Dependencies
 node_modules/
+.vercel/
 
 # Angular build output
 dist/
